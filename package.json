@@ -30,7 +30,7 @@
     },
     "dependencies": {
         "@xmldom/xmldom": "^0.9.12",
-        "axios": "^1.20.0",
+        "axios": "^1.22.0",
         "express": "^5.2.1",
         "rxjs": "^7.8.2",
         "yamljs": "^0.3.0"
